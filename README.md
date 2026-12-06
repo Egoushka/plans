@@ -1,4 +1,4 @@
-> **Archived 2026-12-06.** plans was a Rust planning library. Folded into Egoushka/lab (plans/) on 2026-12-06 because it is a lab experiment with no deployment; full history stays here.
+> **Archived 2026-12-06.** plans was a small language for agent plans where every loop and tool call carries a budget the checker proves before the plan runs. Folded into Egoushka/lab (plans/) on 2026-12-06: a lab experiment with no deployment; full history stays here.
 
 # plans
 
