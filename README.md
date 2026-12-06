@@ -1,3 +1,5 @@
+> **Archived 2026-12-06.** plans was a Rust planning library. Folded into Egoushka/lab (plans/) on 2026-12-06 because it is a lab experiment with no deployment; full history stays here.
+
 # plans
 
 > Checked plans: an agent plan declares the tools it may call with costs and budgets, and a checker proves the bounds before the plan runs.
